@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Word Search Generator</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Word Search Generator</h1>
+        <p>
+          Turn your own word list into a printable word search puzzle with an
+          answer key. Choose the grid size and directions, hide a message, and
+          print or download a PNG.
+        </p>
+        <a
+          href="https://xnian.app/generators/word-search/?utm_source=github&utm_medium=referral&utm_campaign=word_search"
+          >Try the live online demo</a
+        >
+      </header>
+      <section
+        class="tool"
+        data-word-search
+        data-ui='{"label":"Word search generator","titleLabel":"Title","defaultTitle":"Word Search","wordsLabel":"Words · one per line, up to 30","gridSizeLabel":"Grid size","directionsLabel":"Directions","across":"Across","down":"Down","diagonal":"Diagonal","backwards":"Backwards","hiddenMessageLabel":"Hidden message · optional, written into the unused squares from top left","hiddenMessagePlaceholder":"Happy birthday","makePuzzle":"Make puzzle","print":"Print or save as PDF","download":"Download PNG","copyLink":"Copy link","privacyNote":"Your words stay in this browser.","enableJavaScript":"Enable JavaScript to generate a puzzle.","previewLabel":"Puzzle preview","gridLabel":"Word search grid","answersGridLabel":"Grid with the answers marked","runAcross":"across","runDown":"down","runDiagonally":"diagonally","runBackwards":"backwards","directionsList":"{rest}, and {last}","listSeparator":", ","findWords":{"one":"Find {n} word. They can run {directions}.","other":"Find {n} words. They can run {directions}."},"brand":"Made with XNian Studio","answers":"Answers","hiddenMessage":"Hidden message: {message}","notInPuzzle":"Not in the puzzle: {words}","needTwoWords":"Enter at least two words first.","tooManyWords":"Please use no more than 30 words.","chooseDirection":"Choose at least one direction.","placedSome":{"one":"Placed {placed} of {n} word in a {size} grid.","other":"Placed {placed} of {n} words in a {size} grid."},"notFit":{"one":"This does not fit: {words}. Try a larger grid or another direction.","other":"These do not fit: {words}. Try a larger grid or another direction."},"placedAll":{"one":"Placed all {n} word in a {size} grid. Print it, or copy a link that rebuilds the same puzzle.","other":"Placed all {n} words in a {size} grid. Print it, or copy a link that rebuilds the same puzzle."},"findWordsHidden":{"one":"Find {n} word hidden in the grid.","other":"Find {n} words hidden in the grid."},"linkCopied":"Link copied. It rebuilds this puzzle on any device.","copyBlocked":"Copying is blocked in this browser. The link is in the address bar.","start":"Enter words and press Make puzzle. The preview shows exactly what will print."}'
+        aria-label="Word search generator"
+        data-astro-cid-a3q2eldt
+      >
+        <div class="tool-body" data-astro-cid-a3q2eldt>
+          <label class="field" data-astro-cid-a3q2eldt
+            ><span data-astro-cid-a3q2eldt>Title</span
+            ><input
+              type="text"
+              data-title
+              value="Word Search"
+              maxlength="60"
+              data-astro-cid-a3q2eldt /></label
+          ><label class="field" data-astro-cid-a3q2eldt
+            ><span data-astro-cid-a3q2eldt>Words · one per line, up to 30</span
+            ><textarea
+              data-words
+              rows="8"
+              spellcheck="false"
+              placeholder="tiger
+elephant
+giraffe
+zebra
+monkey
+rabbit
+dolphin
+eagle
+shark
+whale
+snake
+horse
+bear
+wolf
+fox
+deer
+owl
+frog
+turtle
+penguin"
+              data-astro-cid-a3q2eldt
+            ></textarea>
+          </label>
+          <div class="tool-row" data-astro-cid-a3q2eldt>
+            <label class="field" data-astro-cid-a3q2eldt
+              ><span data-astro-cid-a3q2eldt>Grid size</span
+              ><select data-size data-astro-cid-a3q2eldt>
+                <option value="10" data-astro-cid-a3q2eldt>10 × 10</option>
+                <option value="12" data-astro-cid-a3q2eldt>12 × 12</option>
+                <option value="14" data-astro-cid-a3q2eldt>14 × 14</option>
+                <option value="15" selected data-astro-cid-a3q2eldt>
+                  15 × 15
+                </option>
+                <option value="16" data-astro-cid-a3q2eldt>16 × 16</option>
+                <option value="18" data-astro-cid-a3q2eldt>18 × 18</option>
+                <option value="20" data-astro-cid-a3q2eldt>20 × 20</option>
+              </select></label
+            >
+            <fieldset class="options" data-astro-cid-a3q2eldt>
+              <legend data-astro-cid-a3q2eldt>Directions</legend>
+              <div class="checks" data-astro-cid-a3q2eldt>
+                <label class="check" data-astro-cid-a3q2eldt
+                  ><input
+                    type="checkbox"
+                    data-direction="horizontal"
+                    checked
+                    data-astro-cid-a3q2eldt
+                  />Across</label
+                ><label class="check" data-astro-cid-a3q2eldt
+                  ><input
+                    type="checkbox"
+                    data-direction="vertical"
+                    checked
+                    data-astro-cid-a3q2eldt
+                  />Down</label
+                ><label class="check" data-astro-cid-a3q2eldt
+                  ><input
+                    type="checkbox"
+                    data-direction="diagonal"
+                    checked
+                    data-astro-cid-a3q2eldt
+                  />Diagonal</label
+                ><label class="check" data-astro-cid-a3q2eldt
+                  ><input
+                    type="checkbox"
+                    data-direction="backwards"
+                    checked
+                    data-astro-cid-a3q2eldt
+                  />Backwards</label
+                >
+              </div>
+            </fieldset>
+          </div>
+          <label class="field" data-astro-cid-a3q2eldt
+            ><span data-astro-cid-a3q2eldt
+              >Hidden message · optional, written into the unused squares from
+              top left</span
+            ><input
+              type="text"
+              data-message
+              maxlength="80"
+              placeholder="Happy birthday"
+              data-astro-cid-a3q2eldt
+          /></label>
+          <div class="tool-row" data-astro-cid-a3q2eldt>
+            <button
+              type="button"
+              class="button"
+              data-generate
+              disabled
+              data-astro-cid-a3q2eldt
+            >
+              Make puzzle</button
+            ><button
+              type="button"
+              class="button secondary"
+              data-print
+              disabled
+              data-astro-cid-a3q2eldt
+            >
+              Print or save as PDF</button
+            ><button
+              type="button"
+              class="button secondary"
+              data-png
+              disabled
+              data-astro-cid-a3q2eldt
+            >
+              Download PNG</button
+            ><button
+              type="button"
+              class="button secondary"
+              data-link
+              disabled
+              data-astro-cid-a3q2eldt
+            >
+              Copy link
+            </button>
+          </div>
+          <p class="status" data-status role="status" data-astro-cid-a3q2eldt>
+            Your words stay in this browser.
+          </p>
+          <noscript
+            ><p class="status" data-astro-cid-a3q2eldt>
+              Enable JavaScript to generate a puzzle.
+            </p></noscript
+          >
+        </div>
+      </section>
+      <section
+        class="sheet"
+        data-sheet
+        aria-label="Puzzle preview"
+        data-astro-cid-a3q2eldt
+      ></section>
+      <footer>
+        <a
+          href="https://xnian.app/generators/word-search/?utm_source=github&utm_medium=referral&utm_campaign=word_search"
+          >Made by XNian Studio</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
